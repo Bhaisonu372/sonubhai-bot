@@ -1,7 +1,7 @@
 from telegram import InlineKeyboardButton, InlineKeyboardMarkup, Update
 from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 
-TOKEN = "8338780042:AAGAccrO8Clj96LQNTA9arKXs43eRvqOt70"
+TOKEN = "8338780042:AAEIIIG3XsGbh4hxIY6mt5ss6itMU14XmE0"
 
 URL1 = "https://t.me/Earning_Zone_Master2024"
 URL2 = "https://t.me/OPLootersOfficial"
